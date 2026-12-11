@@ -21,6 +21,13 @@ Professor: Prof. Allysson Allex Araújo[cite: 14]
 
 ---
 
+## 🔗 Navegação entre sprints
+
+- **Sprint 1 (EP1) — Integração Contínua com GitHub Actions:** [Acessar o repositório da Sprint 1](https://github.com/weberfern/Projeto-Integrado-IV)
+- **Sprint 2 (EP2) — API RESTful com Python/Flask e Swagger:** repositório atual.
+
+---
+
 ## 🌐 Visão Geral do Projeto
 
 Este repositório contém a **API RESTful** da plataforma **Feira Conectada**, desenvolvida em **Python** com **Flask** e documentada interativamente com **Flasgger (Swagger UI)** no âmbito da disciplina integrada de Programação para WEB[cite: 14].
