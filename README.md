@@ -4,7 +4,7 @@ Universidade Federal do Cariri (UFCA)
 Análise e Desenvolvimento de Sistemas (ADS)  
 Disciplina: Projeto Integrado IV [ADS0039]  
 Disciplina Integrada: Programação para WEB<br>
-Professor: Prof. Allysson Allex Araújo[cite: 14]
+Professor: Prof. Allysson Allex Araújo
 
 ---
 
@@ -17,7 +17,7 @@ Professor: Prof. Allysson Allex Araújo[cite: 14]
 | Lucas Gabriel Correia Gonçalves | 2025013479 |
 | Luiz Filipy Soares da Silva | 2025013503 |
 | Marcelo dos Santos Alves | 2023010825 |
-| Weber Fernandes da Silva | 2025019356[cite: 11] |
+| Weber Fernandes da Silva | 2025019356 |
 
 ---
 
@@ -30,7 +30,7 @@ Professor: Prof. Allysson Allex Araújo[cite: 14]
 
 ## 🌐 Visão Geral do Projeto
 
-Este repositório contém a **API RESTful** da plataforma **Feira Conectada**, desenvolvida em **Python** com **Flask** e documentada interativamente com **Flasgger (Swagger UI)** no âmbito da disciplina integrada de Programação para WEB[cite: 14].
+Este repositório contém a **API RESTful** da plataforma **Feira Conectada**, desenvolvida em **Python** com **Flask** e documentada interativamente com **Flasgger (Swagger UI)** no âmbito da disciplina integrada de Programação para WEB.
 
 A API tem como objetivo centralizar e padronizar a consulta e o gerenciamento de feiras agroecológicas locais por meio de endpoints RESTful estruturados, troca de dados em JSON e validação de requisições.
 
